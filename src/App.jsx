@@ -14,53 +14,53 @@ import "./App.css";
 
 const memories = [
   {
-    image: "memories2.jpg",
+    image: "/photos/memories2.jpg",
     title: "A memory to keep",
     caption: "Some moments become a forever part of our hearts.",
   },
   {
-    image: "memories3.jpg",
+    image: "/photos/memories3.jpg",
     title: "My favourite person",
     caption: "Every little moment with you means so much.",
   },
   {
-    image: "memories4.jpg",
+    image: "/photos/memories4.jpg",
     title: "Beautiful memories",
     caption: "The kind of memories I wish I could relive.",
   },
   {
-    image: "memories5.jpeg",
+    image: "/photos/memories5.jpeg",
     title: "Our little world",
     caption: "A bond that makes ordinary days special.",
   },
   {
-    image: "memories6.jpeg",
+    image: "/photos/memories6.jpeg",
     title: "Always together",
     caption: "Distance and time can never change this bond.",
   },
   {
-    image: "memories7.jpeg",
+image: "/photos/memories7.jpeg",
     title: "Endless smiles",
     caption: "Thank you for being a reason behind my smiles.",
   },
   {
-    image: "memories8.jpeg",
+image: "/photos/memories8.jpeg",
     title: "My safe place",
     caption: "Some people just feel like home.",
   },
   {
-    image: "memories9.jpg",
+image: "/photos/memories9.jpg",
     title: "Little moments",
     caption: "The smallest moments often mean the most.",
   },
   {
-    image: "memories10.jpg",
+image: "/photos/memories10.jpg",
     title: "Forever special",
     caption: "You will always have a special place in my heart.",
   },
   {
-    image: "memories11.jpg",
-    title: "A bond for life",
+image: "/photos/memories11.jpg",    
+title: "A bond for life",
     caption: "Lucky to have you as my sister.",
   },
 ];
