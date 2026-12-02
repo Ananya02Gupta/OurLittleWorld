@@ -279,7 +279,7 @@ onClick={async () => {
                     <div className="polaroid">
                       <div className="memory-image-wrap">
                         <img
-                          src={`/photos/${memory.image}`}
+                          src={memory.image}
                           alt={memory.title}
                           className="memory-image"
                           loading="lazy"
@@ -607,7 +607,7 @@ onClick={async () => {
               onClick={(event) => event.stopPropagation()}
             >
               <img
-                src={`/photos/${memories[selectedPhoto].image}`}
+                src={memories[selectedPhoto].image}
                 alt={memories[selectedPhoto].title}
               />
 
